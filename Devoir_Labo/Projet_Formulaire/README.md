@@ -54,10 +54,10 @@ Aucune installation supplémentaire n'est nécessaire.
 
 Ce projet a pour objectifs de :
 
-* pratiquer la création de formulaires HTML ;
-* mettre en forme une page avec CSS ;
-* concevoir une interface utilisateur agréable ;
-* créer un design responsive adapté à différents écrans.
+- pratiquer la création de formulaires HTML ;
+- mettre en forme une page avec CSS ;
+- concevoir une interface utilisateur agréable ;
+- créer un design responsive adapté à différents écrans.
 
 ## Auteur
 
