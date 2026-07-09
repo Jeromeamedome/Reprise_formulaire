@@ -23,18 +23,16 @@ L'interface a été conçue de manière simple, claire, professionnelle et respo
 
 ## Technologies utilisées
 
-- HTML5 
+- HTML5
 - CSS3
 - Git
 - GitHub
 
 ## Structure du projet
 
-
 Projet_Formulaire/
 ─ index.html
-─ README.md
-
+─README.md
 
 ## Installation
 
