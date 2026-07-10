@@ -59,7 +59,7 @@ Ce projet a pour objectifs de :
 
 ## Auteur
 
-Projet réalisé par **Jerome Amedome**.
+Projet réalisé par **Jérôme AMEDOME**.
 
 ## Licence
 
